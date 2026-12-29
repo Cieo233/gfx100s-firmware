@@ -11,3 +11,12 @@ __pycache__/
 *.o
 *.elf
 *.su
+
+# 用户本地生成的启动包及原厂输入
+/firmware/*.zip
+*.DAT
+*.dat
+FFINIT.BIN
+FFBOOT.BIN
+ffinit.bin
+ffboot.bin

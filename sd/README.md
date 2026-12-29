@@ -1,9 +1,5 @@
 # SD 构建输出
 
-当前 v34 源码输出在 `v34/`。从原厂 DAT 重建的命令见 [v34 构建](../docs/v34.md)。
+从项目根目录执行 `python scripts/build_r34.py` 后，当前 R34 启动文件保存在 `sd/r34/`。将同一次生成的 FFINIT.BIN 和 FFBOOT.BIN 成对复制。构建其他历史版本时使用独立目录。
 
-以下为历史 0.1.2-preview 构建。
-
-默认完整版输出在 `ra-fc-eye/`，包含 RA、FC、眼搜索优化、AF 日志和快速加载。把其中 `FFINIT.BIN` 与 `FFBOOT.BIN` 复制到 **exFAT** 卡根目录，启动步骤见项目 README。
-
-`manifest.json` 记录版本与实际模块。开发时指定其他配置会输出到对应子目录；对外下载统一提供完整版。
+[启动说明](../README.md#启动与退出) · [SD 卡准备](../docs/SD卡准备.md)

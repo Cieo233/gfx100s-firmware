@@ -11,3 +11,9 @@
 `third_party/fujimod/`保存实际使用的固定版生成载荷、布局JSON、相关Rust实现与GPL许可。Python版DDR重定位和Fast安装参照该版本的`crates/recovery/src/xp4.rs`及`xp4/sd_card_fast_read.rs`移植。
 
 原厂DAT来自富士官方固件下载，由使用者提供。RA标题底板来源为GFX100S II 1.22资源；FC标识参考富士官方样式；FC现有表来自研究阶段对公开样张及Capture One配置的参数拟合。资源细项见 [assets/README.md](assets/README.md)。
+
+## R34 来源
+
+- 集成测试基准来自研究主工程提交 `8e8e4281` 对应的 R34 SD 包，应用页差分以 2.13 DAT 为输入基准，详见 [R34](docs/R34.md)。
+- 视频读出研究来自 [DearShokaku 的 PR #1](https://github.com/xlxsui/gfx100s-firmware/pull/1)。OG 初版移植自 [YuYue1208 的 GFX Cinema 模块](https://github.com/YuYue1208/gfx-cinema-firmware/tree/53a7eefb6d7a97031571bdba938b8e19c1b234f4)，沿用 GPL-2.0。后续增加高速 4:3 读出、录像缓冲与 AF 调度。
+- 数码裁切及 R2 Lite 来自 [joker08267 的 PR #5](https://github.com/xlxsui/gfx100s-firmware/pull/5)。AF5 参考 [irves3h 的二维搜索](https://github.com/xlxsui/fuji-xp4-face/pull/2)，详见 [RC4](docs/AF5-RC1.md)。
